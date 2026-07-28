@@ -240,6 +240,11 @@ Risk > 70   → TRIGGER ACTION (reroute, switch supplier, rebalance, create PO)
 
 ---
 
+## 🎥 Demo
+
+Demo Video Link (3 Minutes): https://drive.google.com/drive/folders/1wJ2DItGBzQtrtdJ2arnP5-rAokrX9DYP
+
+
 ## 📜 License
 
 MIT
